@@ -1,0 +1,151 @@
+{
+  "nodes": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "N7",
+    "N8",
+    "N9",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15",
+    "N16",
+    "N17",
+    "N18",
+    "N19",
+    "N20",
+    "N21",
+    "N22",
+    "N23",
+    "N24",
+    "N25"
+  ],
+  "edges": [
+    {
+      "from": "N1",
+      "to": "N2",
+      "weight": 1
+    },
+    {
+      "from": "N2",
+      "to": "N3",
+      "weight": 2
+    },
+    {
+      "from": "N3",
+      "to": "N4",
+      "weight": 3
+    },
+    {
+      "from": "N4",
+      "to": "N5",
+      "weight": 2
+    },
+    {
+      "from": "N5",
+      "to": "N6",
+      "weight": 1
+    },
+    {
+      "from": "N6",
+      "to": "N7",
+      "weight": 3
+    },
+    {
+      "from": "N7",
+      "to": "N8",
+      "weight": 4
+    },
+    {
+      "from": "N8",
+      "to": "N9",
+      "weight": 5
+    },
+    {
+      "from": "N9",
+      "to": "N10",
+      "weight": 3
+    },
+    {
+      "from": "N10",
+      "to": "N11",
+      "weight": 4
+    },
+    {
+      "from": "N11",
+      "to": "N12",
+      "weight": 2
+    },
+    {
+      "from": "N12",
+      "to": "N13",
+      "weight": 1
+    },
+    {
+      "from": "N13",
+      "to": "N14",
+      "weight": 3
+    },
+    {
+      "from": "N14",
+      "to": "N15",
+      "weight": 2
+    },
+    {
+      "from": "N15",
+      "to": "N16",
+      "weight": 5
+    },
+    {
+      "from": "N16",
+      "to": "N17",
+      "weight": 1
+    },
+    {
+      "from": "N17",
+      "to": "N18",
+      "weight": 3
+    },
+    {
+      "from": "N18",
+      "to": "N19",
+      "weight": 4
+    },
+    {
+      "from": "N19",
+      "to": "N20",
+      "weight": 2
+    },
+    {
+      "from": "N20",
+      "to": "N21",
+      "weight": 5
+    },
+    {
+      "from": "N21",
+      "to": "N22",
+      "weight": 1
+    },
+    {
+      "from": "N22",
+      "to": "N23",
+      "weight": 2
+    },
+    {
+      "from": "N23",
+      "to": "N24",
+      "weight": 3
+    },
+    {
+      "from": "N24",
+      "to": "N25",
+      "weight": 4
+    }
+  ]
+}

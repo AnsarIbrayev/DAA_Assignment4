@@ -1,0 +1,91 @@
+{
+  "nodes": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5",
+    "A6",
+    "A7",
+    "A8",
+    "A9",
+    "A10",
+    "A11",
+    "A12",
+    "A13",
+    "A14",
+    "A15"
+  ],
+  "edges": [
+    {
+      "from": "A1",
+      "to": "A2",
+      "weight": 3
+    },
+    {
+      "from": "A2",
+      "to": "A3",
+      "weight": 2
+    },
+    {
+      "from": "A3",
+      "to": "A4",
+      "weight": 4
+    },
+    {
+      "from": "A4",
+      "to": "A5",
+      "weight": 1
+    },
+    {
+      "from": "A5",
+      "to": "A6",
+      "weight": 5
+    },
+    {
+      "from": "A6",
+      "to": "A7",
+      "weight": 3
+    },
+    {
+      "from": "A7",
+      "to": "A8",
+      "weight": 2
+    },
+    {
+      "from": "A8",
+      "to": "A9",
+      "weight": 1
+    },
+    {
+      "from": "A9",
+      "to": "A10",
+      "weight": 2
+    },
+    {
+      "from": "A10",
+      "to": "A11",
+      "weight": 4
+    },
+    {
+      "from": "A11",
+      "to": "A12",
+      "weight": 3
+    },
+    {
+      "from": "A12",
+      "to": "A13",
+      "weight": 5
+    },
+    {
+      "from": "A13",
+      "to": "A14",
+      "weight": 2
+    },
+    {
+      "from": "A14",
+      "to": "A15",
+      "weight": 1
+    }
+  ]
+}

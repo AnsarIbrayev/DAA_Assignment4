@@ -1,0 +1,60 @@
+{
+  "nodes": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+  ],
+  "edges": [
+    {
+      "from": "A",
+      "to": "B",
+      "weight": 2
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "weight": 1
+    },
+    {
+      "from": "C",
+      "to": "A",
+      "weight": 3
+    },
+    {
+      "from": "B",
+      "to": "D",
+      "weight": 4
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "weight": 2
+    },
+    {
+      "from": "E",
+      "to": "F",
+      "weight": 3
+    },
+    {
+      "from": "F",
+      "to": "G",
+      "weight": 2
+    },
+    {
+      "from": "G",
+      "to": "H",
+      "weight": 4
+    },
+    {
+      "from": "H",
+      "to": "I",
+      "weight": 5
+    }
+  ]
+}
